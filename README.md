@@ -8,7 +8,7 @@ This project simulates a nightly CRM data processing pipeline for a subscription
 
 It extracts data from five CSV files, transforms and validates the records, applies business rules, and loads the processed data into a SQLite warehouse.
 
-The pipeline also generates team-wise CSV queues, rejected-record reports, and duplicate lead mappings.
+The pipeline also generates team-wise CSV queues, rejected-record reports, duplicate activity reports, and duplicate lead mappings.
 
 ## Technology Stack
 
@@ -38,9 +38,10 @@ crm-lifecycle-etl/
 ├── output/
 │   ├── queues/
 │   ├── rejects/
-│   └── crm_warehouse.db
+│   └── crm_warehouse.db (generated locally)
 │
 ├── src/
+│   ├── __init__.py
 │   ├── extract.py
 │   ├── transform.py
 │   ├── rules.py
@@ -53,6 +54,7 @@ crm-lifecycle-etl/
 ├── tests/
 │   ├── test_rules.py
 │   ├── test_load.py
+│   ├── test_transform.py
 │   └── test_validation.py
 │
 ├── requirements.txt
@@ -62,35 +64,42 @@ crm-lifecycle-etl/
 ## ETL Pipeline
 
 ### 1. Extraction
+
 - Reads five source CSV files.
 - Validates the availability of required input files.
 - Logs extracted row counts.
 
-### 2. Transformation
+### 2. Transformation and Data Quality
+
 - Normalizes email addresses and lead statuses.
+- Validates email formats.
 - Cleans phone numbers and country values.
 - Parses mixed date formats.
 - Cleans numeric amounts.
 - Deduplicates leads using normalized email addresses.
 - Remaps related records to canonical lead IDs.
-- Removes exact duplicate activities.
+- Removes exact duplicate activity records and exports them for auditing.
 - Quarantines records with invalid foreign keys.
 
 ### 3. Lead Scoring and Lifecycle Routing
+
 - Calculates engagement scores using recent activities.
 - Assigns lead priorities: High, Medium, and Low.
 - Applies business rules to assign each lead exactly one lifecycle stage and team.
 - Records a readable routing reason.
 
 ### 4. Database Loading
+
 - Loads cleaned records into a SQLite warehouse.
 - Tracks processing runs and rule versions.
 - Supports idempotent execution for the same run ID.
 - Preserves historical records across different rule versions.
 
 ### 5. Output Generation
+
 - Exports CSV queues for individual teams.
 - Exports rejected records with rejection reasons.
+- Exports duplicate activity records.
 - Exports duplicate lead ID mappings.
 
 ## Lifecycle Teams
@@ -116,6 +125,8 @@ The project includes five SQL analytics queries:
 3. Customer lifetime value for accounts in the renewal window.
 4. Lead source conversion share for SQL-or-better leads.
 5. High-severity unresolved tickets ranked by customer value.
+
+The SQL file includes the five queries, their assumptions, and verified results from the ETL run.
 
 See `sql/analytics.sql`.
 
@@ -162,10 +173,16 @@ python -m pytest -v
 Automated tests cover:
 
 - Lead scoring and priority assignment.
-- Lifecycle routing.
-- Routing validation.
+- Lifecycle routing and routing validation.
 - Database idempotency.
 - Rule version history.
+- Email format validation.
+- Handling of invalid and missing email addresses.
+- Duplicate activity detection and auditing.
+- Supported lead statuses.
+- Required-field and foreign-key validation.
+
+**Latest test result:** 14 tests passed.
 
 ## Design Documentation
 
