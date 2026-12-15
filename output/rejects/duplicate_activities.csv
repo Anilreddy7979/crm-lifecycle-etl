@@ -1,0 +1,7 @@
+activity_id,lead_id,activity_type,activity_date,rejection_reason
+A00586,L0145,web_visit,2026-11-15,duplicate_activity
+A00646,L0162,meeting,2026-10-06,duplicate_activity
+A00816,L0210,call,2026-05-14,duplicate_activity
+A00791,L0205,demo_request,06-Nov-2026,duplicate_activity
+A00725,L0185,web_visit,2026-11-15,duplicate_activity
+A00317,L0081,demo_request,2026-11-15,duplicate_activity

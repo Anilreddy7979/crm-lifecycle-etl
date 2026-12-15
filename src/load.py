@@ -230,7 +230,25 @@ def export_outputs(clean_data, routed_data, audit, output_dir):
             f"Rejected rows: {len(rejected)}"
         )
 
-    # 4. Export duplicate lead mapping.
+
+    
+    # 4. Export duplicate activities.
+    duplicate_activities = audit.get(
+        "duplicate_activities",
+        pd.DataFrame()
+    )
+
+    duplicate_activities.to_csv(
+        rejects_dir / "duplicate_activities.csv",
+        index=False,
+    )
+
+    print(
+        f"Duplicate activities exported: {len(duplicate_activities)}"
+    )
+
+
+    # 5. Export duplicate lead mapping.
     duplicate_mapping = audit.get("duplicate_lead_mapping", {})
 
     mapping_df = pd.DataFrame(

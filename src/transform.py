@@ -19,6 +19,21 @@ VALID_LEAD_STATUSES = {
 
 
 
+def validate_email_format(email):
+    """
+    Check whether an email has a basic valid format.
+    """
+    import re
+
+    if pd.isna(email):
+        return False
+
+    pattern = r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+
+    return bool(re.match(pattern, str(email)))
+
+
+
 
 def normalize_leads(leads):
     """
@@ -48,9 +63,46 @@ def normalize_leads(leads):
 
     # Normalize email addresses
     leads["email"] = leads["email"].str.lower()
+    # Replace invalid email addresses with missing values.
+    invalid_email_mask = (
+        leads["email"].notna()
+        & ~leads["email"].apply(validate_email_format)
+    )
+
+    leads.loc[invalid_email_mask, "email"] = pd.NA
 
     # Normalize lead statuses
     leads["lead_status"] = leads["lead_status"].str.lower()
+
+    return leads
+
+
+
+
+def validate_email_addresses(leads):
+    """
+    Validate email formats without automatically rejecting leads.
+    Missing and invalid emails are excluded from email-based deduplication.
+    """
+
+    leads = leads.copy()
+
+    email_pattern = (
+        r"^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+"
+        r"@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$"
+    )
+
+    valid_mask = leads["email"].str.fullmatch(
+        email_pattern,
+        na=False
+    )
+
+    missing_mask = leads["email"].isna()
+
+    leads["email_validation_status"] = "invalid"
+
+    leads.loc[valid_mask, "email_validation_status"] = "valid"
+    leads.loc[missing_mask, "email_validation_status"] = "missing"
 
     return leads
 
@@ -90,8 +142,18 @@ def deduplicate_leads(leads):
     leads = leads.copy()
 
     # Separate records with and without email
-    valid_email = leads[leads["email"].notna()].copy()
-    missing_email = leads[leads["email"].isna()].copy()
+    
+    if "email_validation_status" in leads.columns:
+        valid_email = leads[
+            leads["email_validation_status"] == "valid"
+        ].copy()
+
+        missing_email = leads[
+            leads["email_validation_status"] != "valid"
+        ].copy()
+    else:
+        valid_email = leads[leads["email"].notna()].copy()
+        missing_email = leads[leads["email"].isna()].copy()
 
     # Sort by creation date and lead ID
     valid_email = valid_email.sort_values(
@@ -159,24 +221,26 @@ def remap_related_records(data, duplicate_mapping):
 
 
 
+
 def remove_duplicate_activities(activities):
     """
-    Remove exact duplicate activity records.
+    Remove exact duplicate activity records
+    and return duplicates separately for auditing.
     """
 
     activities = activities.copy()
 
-    original_count = len(activities)
+    duplicate_mask = activities.duplicated(keep="first")
 
-    activities = activities.drop_duplicates(
-        keep="first"
-    ).copy()
+    duplicate_activities = activities.loc[duplicate_mask].copy()
 
-    removed_count = original_count - len(activities)
+    duplicate_activities["rejection_reason"] = "duplicate_activity"
 
-    print("Duplicate activities removed:", removed_count)
+    clean_activities = activities.loc[~duplicate_mask].copy()
 
-    return activities
+    print("Duplicate activities removed:", len(duplicate_activities))
+
+    return clean_activities, duplicate_activities
 
 
 
@@ -341,6 +405,7 @@ def normalize_country_and_phone(leads):
 
 
 
+
 def transform_data(raw_data):
     """
     Run the complete cleaning and transformation process.
@@ -349,6 +414,7 @@ def transform_data(raw_data):
     # Step 1: Normalize and clean leads
     leads = normalize_leads(raw_data["leads"])
     leads = clean_lead_fields(leads)
+    leads = validate_email_addresses(leads)
     leads = normalize_country_and_phone(leads)
 
     # Step 2: Remove duplicate leads
@@ -373,10 +439,12 @@ def transform_data(raw_data):
         related_data
     )
 
-    # Step 6: Remove exact duplicate activities
-    clean_data["activities"] = remove_duplicate_activities(
+    # Step 6: Remove duplicate activities and preserve them
+    clean_activities, duplicate_activities = remove_duplicate_activities(
         clean_data["activities"]
     )
+
+    clean_data["activities"] = clean_activities
 
     # Step 7: Clean dates, amounts and statuses
     clean_data = clean_related_data(clean_data)
@@ -388,7 +456,9 @@ def transform_data(raw_data):
     }, {
         "duplicate_lead_mapping": duplicate_mapping,
         "quarantine": quarantine,
+        "duplicate_activities": duplicate_activities,
     }
+
 
 
 
