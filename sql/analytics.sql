@@ -155,3 +155,61 @@ FROM high_priority_tickets t
 LEFT JOIN order_value ov ON t.lead_id = ov.lead_id
 LEFT JOIN won_value wv ON t.lead_id = wv.lead_id
 ORDER BY customer_value DESC, t.ticket_id;
+
+
+
+-- =========================================================
+-- VERIFIED QUERY RESULTS
+-- Generated from output/crm_warehouse.db
+-- ETL Run ID: 2026-11-16_v1.0
+-- =========================================================
+
+-- QUERY 1: Lead count per lifecycle stage
+-- New Lead: 98
+-- Qualified Lead: 71
+-- Existing Customer: 40
+-- Opportunity Lost: 14
+-- New Customer: 9
+-- Support Required: 7
+-- Renewal Due: 6
+-- Nurture Required: 4
+
+-- QUERY 2: Workload per team and priority
+-- Account Management | Low: 40
+-- Customer Success | Low: 9
+-- Enterprise Sales | High: 3, Low: 16, Medium: 12
+-- Inside Sales | High: 12, Low: 108, Medium: 18
+-- Marketing Nurture | Low: 4
+-- Renewals | Low: 6
+-- Service | Low: 7
+-- Win-back | Low: 14
+
+-- QUERY 3: Customers in renewal window
+-- Lead ID | Contract End Date | Lifetime Value
+-- L0139  | 2026-12-15 | 60000
+-- L0175  | 2026-11-28 | 60000
+-- L0065  | 2026-12-08 | 24000
+-- L0093  | 2026-11-23 | 12000
+-- L0121  | 2026-11-23 | 12000
+-- L0138  | 2026-11-24 | 12000
+-- L0066  | 2026-11-22 | 5000
+-- L0174  | 2026-11-27 | 5000
+
+-- QUERY 4: Lead source conversion share
+-- Paid Search | 34 total | 22 SQL-or-better | 64.71%
+-- Referral    | 34 total | 20 SQL-or-better | 58.82%
+-- Trade Show  | 34 total | 19 SQL-or-better | 55.88%
+-- Webinar     | 34 total | 18 SQL-or-better | 52.94%
+-- Website     | 45 total | 22 SQL-or-better | 48.89%
+-- Partner     | 36 total | 17 SQL-or-better | 47.22%
+-- Outbound    | 32 total | 15 SQL-or-better | 46.88%
+
+-- QUERY 5: High-severity unresolved tickets
+-- Ticket ID | Lead ID | Status | Customer Value | Rank
+-- T00042 | L0118 | open      | 240000 | 1
+-- T00053 | L0139 | escalated | 120000 | 2
+-- T00065 | L0175 | open      | 120000 | 2
+-- T00079 | L0228 | escalated | 48000  | 3
+-- T00049 | L0133 | escalated | 24000  | 4
+-- T00017 | L0037 | open      | 10000  | 5
+-- T00044 | L0123 | open      | 10000  | 5
