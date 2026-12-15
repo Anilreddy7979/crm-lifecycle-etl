@@ -1,0 +1,7 @@
+lead_id,first_name,last_name,email,phone,company,country,source,lead_status,lifecycle_stage,assigned_team,lead_score,priority,routing_reason
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,919881202356,Nova Retail 97,United States,Partner,converted,Renewal Due,Renewals,10,Low,Contract ending within 30 days.
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,,Bright Logistics 28,India,Trade Show,converted,Renewal Due,Renewals,3,Low,Contract ending within 30 days.
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,,Bright Systems 74,India,Website,converted,Renewal Due,Renewals,3,Low,Contract ending within 30 days.
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,,Bright Mobility 56,India,Referral,converted,Renewal Due,Renewals,10,Low,Contract ending within 30 days.
+L0138,Hana,Sharma,hana.sharma@pioneer-logistics-62.example.com,,Pioneer Logistics 62,United States,Paid Search,converted,Renewal Due,Renewals,0,Low,Contract ending within 30 days.
+L0065,Noah,Brown,noah.brown@apex-retail-49.example.com,,Apex Retail 49,United Kingdom,Paid Search,converted,Renewal Due,Renewals,0,Low,Contract ending within 30 days.

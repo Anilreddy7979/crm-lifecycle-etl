@@ -1,0 +1,2 @@
+ticket_id,lead_id,opened_date,status,severity,rejection_reason
+T00082,L7773,2026-11-12,Open,High,Referenced lead_id does not exist

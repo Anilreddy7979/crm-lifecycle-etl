@@ -1,0 +1,7 @@
+activity_id,lead_id,activity_type,activity_date,rejection_reason
+A00948,L7771,web_visit,2026-10-23,Referenced lead_id does not exist
+A00949,L7772,web_visit,2026-11-11,Referenced lead_id does not exist
+A00950,L7773,web_visit,2026-10-30,Referenced lead_id does not exist
+A00951,L7774,web_visit,2026-10-22,Referenced lead_id does not exist
+A00952,L7775,web_visit,2026-11-01,Referenced lead_id does not exist
+A00953,L7776,web_visit,2026-10-23,Referenced lead_id does not exist

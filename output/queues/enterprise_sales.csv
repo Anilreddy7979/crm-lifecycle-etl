@@ -1,0 +1,32 @@
+lead_id,first_name,last_name,email,phone,company,country,source,lead_status,lifecycle_stage,assigned_team,lead_score,priority,routing_reason
+L0131,Emma,Khan,emma.khan@zen-health-23.example.com,919892510102,Zen Health 23,India,Trade Show,working,Qualified Lead,Enterprise Sales,4,Low,Qualified lead or active sales opportunity.
+L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,919828687800,Zen Foods 22,United States,Trade Show,working,Qualified Lead,Enterprise Sales,11,Low,Qualified lead or active sales opportunity.
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,7975551067,Nova Mobility 85,United States,Outbound,qualified,Qualified Lead,Enterprise Sales,31,Medium,Qualified lead or active sales opportunity.
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,India,Referral,qualified,Qualified Lead,Enterprise Sales,51,High,Qualified lead or active sales opportunity.
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,6325551606,Nova Works 63,India,Referral,qualified,Qualified Lead,Enterprise Sales,13,Low,Qualified lead or active sales opportunity.
+L0233,Rohan,Patel,rohan.patel@apex-logistics-14.example.com,919865792417,Apex Logistics 14,Germany,Trade Show,qualified,Qualified Lead,Enterprise Sales,16,Low,Qualified lead or active sales opportunity.
+L0083,Sofia,Roy,sofia.roy@cedar-finance-55.example.com,919828767690,Cedar Finance 55,UAE,Partner,qualified,Qualified Lead,Enterprise Sales,13,Low,Qualified lead or active sales opportunity.
+L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,919874174787,Zen Logistics 66,United Kingdom,Partner,working,Qualified Lead,Enterprise Sales,1,Low,Qualified lead or active sales opportunity.
+L0050,Ethan,Müller,ethan.muller@zen-labs-41.example.com,,Zen Labs 41,United States,Webinar,working,Qualified Lead,Enterprise Sales,23,Medium,Qualified lead or active sales opportunity.
+L0142,Nina,Silva,nina.silva@blue-logistics-99.example.com,919880327779,Blue Logistics 99,India,Partner,qualified,Qualified Lead,Enterprise Sales,34,Medium,Qualified lead or active sales opportunity.
+L0040,Kabir,Singh,kabir.singh@blue-foods-7.example.com,,Blue Foods 7,United States,Website,qualified,Qualified Lead,Enterprise Sales,21,Medium,Qualified lead or active sales opportunity.
+L0185,Liam,Rossi,liam.rossi@blue-foods-50.example.com,4645555336,Blue Foods 50,United States,Trade Show,qualified,Qualified Lead,Enterprise Sales,44,High,Qualified lead or active sales opportunity.
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,,Orbit Systems 21,United Kingdom,Webinar,qualified,Qualified Lead,Enterprise Sales,8,Low,Qualified lead or active sales opportunity.
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,,Nova Works 94,United States,Paid Search,qualified,Qualified Lead,Enterprise Sales,34,Medium,Qualified lead or active sales opportunity.
+L0085,Emma,Costa,emma.costa@cedar-health-82.example.com,,Cedar Health 82,Germany,Webinar,working,Qualified Lead,Enterprise Sales,10,Low,Qualified lead or active sales opportunity.
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,2105558682,Summit Finance 75,United Kingdom,Partner,qualified,Qualified Lead,Enterprise Sales,16,Low,Qualified lead or active sales opportunity.
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,919859469782,Blue Logistics 73,Germany,Outbound,qualified,Qualified Lead,Enterprise Sales,0,Low,Qualified lead or active sales opportunity.
+L0150,Sofia,Patel,sofia.patel@zen-foods-85.example.com,919880574548,Zen Foods 85,India,Website,working,Qualified Lead,Enterprise Sales,21,Medium,Qualified lead or active sales opportunity.
+L0147,Sofia,Rossi,sofia.rossi@orbit-systems-26.example.com,919816991067,Orbit Systems 26,United States,Website,qualified,Qualified Lead,Enterprise Sales,35,Medium,Qualified lead or active sales opportunity.
+L0197,Liam,Brown,liam.brown@orbit-health-11.example.com,919833999716,Orbit Health 11,India,Paid Search,qualified,Qualified Lead,Enterprise Sales,33,Medium,Qualified lead or active sales opportunity.
+L0053,Arjun,Silva,arjun.silva@orbit-mobility-39.example.com,919812232974,Orbit Mobility 39,United States,Outbound,working,Qualified Lead,Enterprise Sales,4,Low,Qualified lead or active sales opportunity.
+L0211,Dev,Roy,dev.roy@nova-foods-46.example.com,,Nova Foods 46,United Kingdom,Website,working,Qualified Lead,Enterprise Sales,16,Low,Qualified lead or active sales opportunity.
+L0082,Zara,Kapoor,zara.kapoor@orbit-logistics-2.example.com,,Orbit Logistics 2,India,Partner,working,Qualified Lead,Enterprise Sales,14,Low,Qualified lead or active sales opportunity.
+L0048,Zara,Garcia,zara.garcia@summit-labs-31.example.com,,Summit Labs 31,India,Trade Show,working,Qualified Lead,Enterprise Sales,8,Low,Qualified lead or active sales opportunity.
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,9855554813,Nova Logistics 61,United States,Referral,qualified,Qualified Lead,Enterprise Sales,20,Medium,Qualified lead or active sales opportunity.
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,919822799546,Bright Works 89,United Kingdom,Website,qualified,Qualified Lead,Enterprise Sales,26,Medium,Qualified lead or active sales opportunity.
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,,Cedar Finance 12,India,Referral,qualified,Qualified Lead,Enterprise Sales,28,Medium,Qualified lead or active sales opportunity.
+L0074,Hana,Smith,hana.smith@north-retail-85.example.com,,North Retail 85,United Kingdom,Website,working,Qualified Lead,Enterprise Sales,12,Low,Qualified lead or active sales opportunity.
+L0078,Isha,Das,isha.das@zen-works-71.example.com,,Zen Works 71,Germany,Outbound,qualified,Qualified Lead,Enterprise Sales,53,High,Qualified lead or active sales opportunity.
+L0035,Liam,Müller,liam.muller@zen-foods-74.example.com,919895918360,Zen Foods 74,India,Outbound,working,Qualified Lead,Enterprise Sales,26,Medium,Qualified lead or active sales opportunity.
+L0044,Maya,Müller,maya.muller@nova-health-48.example.com,,Nova Health 48,United Kingdom,Partner,working,Qualified Lead,Enterprise Sales,15,Low,Qualified lead or active sales opportunity.

@@ -1,0 +1,139 @@
+lead_id,first_name,last_name,email,phone,company,country,source,lead_status,lifecycle_stage,assigned_team,lead_score,priority,routing_reason
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,India,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,United States,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,919816232730,Apex Foods 61,United States,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,3835558433,Cedar Foods 42,United States,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,United Kingdom,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,United States,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,919815935671,Bright Mobility 1,United Kingdom,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,Germany,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,919814809280,Blue Health 52,UAE,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0213,Rohan,Fox,rohan.fox@apex-systems-42.example.com,8045551739,Apex Systems 42,UAE,Website,qualified,Qualified Lead,Inside Sales,44,High,Qualified lead or active sales opportunity.
+L0136,Kabir,Lee,kabir.lee@zen-works-99.example.com,919855588495,Zen Works 99,India,Paid Search,qualified,Qualified Lead,Inside Sales,56,High,Qualified lead or active sales opportunity.
+L0014,Kabir,Khan,kabir.khan@cedar-labs-94.example.com,,Cedar Labs 94,UAE,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0161,Lucas,Khan,lucas.khan@summit-health-17.example.com,9805555372,Summit Health 17,India,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0160,Arjun,Khan,arjun.khan@cedar-labs-84.example.com,919831212832,Cedar Labs 84,India,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,7485551306,Nova Mobility 93,United States,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0098,Zara,Nguyen,zara.nguyen@orbit-health-5.example.com,919812694823,Orbit Health 5,United Kingdom,Webinar,qualified,Qualified Lead,Inside Sales,38,Medium,Qualified lead or active sales opportunity.
+L0023,Maya,Khan,maya.khan@pioneer-mobility-43.example.com,,Pioneer Mobility 43,United Kingdom,Outbound,new,New Lead,Inside Sales,4,Low,New lead requiring initial sales follow-up.
+L0159,Hana,Mehta,hana.mehta@cedar-retail-74.example.com,,Cedar Retail 74,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0047,Nina,Brown,nina.brown@north-labs-10.example.com,919833173544,North Labs 10,United States,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0169,Sofia,Brown,sofia.brown@zen-foods-53.example.com,919854800838,Zen Foods 53,United States,Referral,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0036,Noah,Mehta,noah.mehta@north-labs-33.example.com,919833286644,North Labs 33,United Kingdom,Paid Search,qualified,Qualified Lead,Inside Sales,19,Low,Qualified lead or active sales opportunity.
+L0033,Isha,Rossi,isha.rossi@nova-finance-45.example.com,919834347841,Nova Finance 45,India,Website,qualified,Qualified Lead,Inside Sales,31,Medium,Qualified lead or active sales opportunity.
+L0158,Omar,Walker,omar.walker@zen-studio-12.example.com,919836692577,Zen Studio 12,United States,Referral,qualified,Qualified Lead,Inside Sales,49,High,Qualified lead or active sales opportunity.
+L0143,Hana,Das,hana.das@zen-foods-68.example.com,5555558891,Zen Foods 68,United States,Referral,new,New Lead,Inside Sales,11,Low,New lead requiring initial sales follow-up.
+L0177,Hana,Lee,hana.lee@apex-works-83.example.com,919822151134,Apex Works 83,India,Paid Search,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0214,Emma,Rossi,emma.rossi@blue-works-76.example.com,,Blue Works 76,India,Partner,qualified,Qualified Lead,Inside Sales,28,Medium,Qualified lead or active sales opportunity.
+L0156,Kabir,Fox,kabir.fox@bright-works-6.example.com,9015557124,Bright Works 6,India,Partner,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0096,Rohan,Roy,rohan.roy@north-finance-39.example.com,,North Finance 39,Germany,Partner,new,New Lead,Inside Sales,10,Low,New lead requiring initial sales follow-up.
+L0069,Olivia,Müller,olivia.muller@cedar-labs-89.example.com,919877215278,Cedar Labs 89,India,Referral,working,Qualified Lead,Inside Sales,12,Low,Qualified lead or active sales opportunity.
+L0157,Omar,Brown,omar.brown@pioneer-retail-27.example.com,,Pioneer Retail 27,India,Paid Search,new,New Lead,Inside Sales,12,Low,New lead requiring initial sales follow-up.
+L0126,Hana,Smith,hana.smith@nova-labs-69.example.com,919845330756,Nova Labs 69,India,Outbound,working,Qualified Lead,Inside Sales,12,Low,Qualified lead or active sales opportunity.
+L0081,Omar,Iyer,omar.iyer@apex-studio-74.example.com,919885986307,Apex Studio 74,United Kingdom,Website,qualified,Qualified Lead,Inside Sales,44,High,Qualified lead or active sales opportunity.
+L0163,Arjun,Patel,arjun.patel@summit-systems-57.example.com,4925558558,Summit Systems 57,India,Partner,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0179,Emma,Khan,emma.khan@nova-labs-18.example.com,8635551257,Nova Labs 18,United Kingdom,Webinar,qualified,Qualified Lead,Inside Sales,57,High,Qualified lead or active sales opportunity.
+L0198,Dev,Kapoor,dev.kapoor@pioneer-works-59.example.com,3355556021,Pioneer Works 59,United Kingdom,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0089,Aarav,Lee,aarav.lee@nova-health-27.example.com,919841966313,Nova Health 27,United States,Website,new,New Lead,Inside Sales,4,Low,New lead requiring initial sales follow-up.
+L0172,Rohan,Nguyen,rohan.nguyen@zen-health-97.example.com,,Zen Health 97,United States,Referral,qualified,Qualified Lead,Inside Sales,28,Medium,Qualified lead or active sales opportunity.
+L0070,Rohan,Müller,rohan.muller@apex-health-12.example.com,,Apex Health 12,India,Paid Search,working,Qualified Lead,Inside Sales,15,Low,Qualified lead or active sales opportunity.
+L0207,Zara,Khan,zara.khan@bright-retail-40.example.com,,Bright Retail 40,India,Website,qualified,Qualified Lead,Inside Sales,28,Medium,Qualified lead or active sales opportunity.
+L0192,Zara,Garcia,zara.garcia@apex-retail-13.example.com,4045557152,Apex Retail 13,United Kingdom,Website,new,New Lead,Inside Sales,20,Medium,New lead requiring initial sales follow-up.
+L0003,Kabir,Silva,kabir.silva@cedar-studio-2.example.com,919820099059,Cedar Studio 2,Germany,Webinar,new,New Lead,Inside Sales,6,Low,New lead requiring initial sales follow-up.
+L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,919843486016,Bright Retail 26,United States,Referral,qualified,Qualified Lead,Inside Sales,9,Low,Qualified lead or active sales opportunity.
+L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,9575552625,Nova Mobility 80,India,Webinar,qualified,Qualified Lead,Inside Sales,51,High,Qualified lead or active sales opportunity.
+L0043,Maya,Iyer,maya.iyer@summit-logistics-26.example.com,,Summit Logistics 26,United Kingdom,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0227,Dev,Khan,dev.khan@summit-logistics-83.example.com,,Summit Logistics 83,India,Webinar,qualified,Qualified Lead,Inside Sales,21,Medium,Qualified lead or active sales opportunity.
+L0141,Emma,Fox,emma.fox@zen-foods-10.example.com,,Zen Foods 10,United States,Trade Show,qualified,Qualified Lead,Inside Sales,15,Low,Qualified lead or active sales opportunity.
+L0026,Dev,Iyer,dev.iyer@nova-logistics-85.example.com,,Nova Logistics 85,United States,Trade Show,new,New Lead,Inside Sales,16,Low,New lead requiring initial sales follow-up.
+L0191,Zara,Das,zara.das@summit-systems-7.example.com,,Summit Systems 7,India,Website,qualified,Qualified Lead,Inside Sales,47,High,Qualified lead or active sales opportunity.
+L0205,Arjun,Smith,arjun.smith@pioneer-retail-99.example.com,,Pioneer Retail 99,United States,Referral,qualified,Qualified Lead,Inside Sales,56,High,Qualified lead or active sales opportunity.
+L0108,Isha,Müller,isha.muller@blue-logistics-58.example.com,9795553762,Blue Logistics 58,India,Trade Show,qualified,Qualified Lead,Inside Sales,56,High,Qualified lead or active sales opportunity.
+L0008,Arjun,Silva,arjun.silva@zen-finance-97.example.com,,Zen Finance 97,United Kingdom,Webinar,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0113,Hana,Lee,hana.lee@apex-mobility-4.example.com,,Apex Mobility 4,United States,Partner,qualified,Qualified Lead,Inside Sales,23,Medium,Qualified lead or active sales opportunity.
+L0013,Ethan,Smith,ethan.smith@zen-retail-14.example.com,,Zen Retail 14,United States,Website,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0114,Hana,Patel,hana.patel@blue-labs-65.example.com,,Blue Labs 65,United States,Website,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0120,Hana,Patel,hana.patel@zen-systems-63.example.com,,Zen Systems 63,Germany,Website,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0135,Olivia,Roy,olivia.roy@apex-finance-36.example.com,,Apex Finance 36,India,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0208,Chloe,Sharma,chloe.sharma@north-labs-96.example.com,5565556770,North Labs 96,UAE,Webinar,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0155,Lucas,Costa,lucas.costa@apex-mobility-12.example.com,,Apex Mobility 12,UAE,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0105,Nina,Khan,nina.khan@bright-mobility-2.example.com,,Bright Mobility 2,United States,Paid Search,working,Qualified Lead,Inside Sales,23,Medium,Qualified lead or active sales opportunity.
+L0010,Rohan,Costa,rohan.costa@pioneer-studio-78.example.com,,Pioneer Studio 78,United States,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0184,Sofia,Garcia,sofia.garcia@north-mobility-17.example.com,919898099795,North Mobility 17,United States,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0132,Aarav,Sharma,aarav.sharma@zen-studio-16.example.com,,Zen Studio 16,India,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0045,Lucas,Patel,lucas.patel@north-foods-47.example.com,,North Foods 47,United States,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0146,Kabir,Mehta,kabir.mehta@blue-retail-59.example.com,,Blue Retail 59,United States,Webinar,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0166,Olivia,Rossi,olivia.rossi@zen-studio-27.example.com,,Zen Studio 27,UAE,Outbound,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0068,Dev,Walker,dev.walker@nova-logistics-10.example.com,7775551539,Nova Logistics 10,India,Webinar,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0009,Nina,Mehta,nina.mehta@nova-works-10.example.com,,Nova Works 10,India,Webinar,qualified,Qualified Lead,Inside Sales,56,High,Qualified lead or active sales opportunity.
+L0239,Dev,Patel,dev.patel@pioneer-systems-54.example.com,,Pioneer Systems 54,Germany,Trade Show,qualified,Qualified Lead,Inside Sales,6,Low,Qualified lead or active sales opportunity.
+L0027,Lucas,Nguyen,lucas.nguyen@nova-works-38.example.com,6795552233,Nova Works 38,United Kingdom,Outbound,new,New Lead,Inside Sales,4,Low,New lead requiring initial sales follow-up.
+L0206,Sofia,Costa,sofia.costa@orbit-health-15.example.com,,Orbit Health 15,United Kingdom,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0090,Rohan,Smith,rohan.smith@zen-mobility-8.example.com,,Zen Mobility 8,United Kingdom,Partner,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0173,Maya,Das,maya.das@cedar-studio-15.example.com,,Cedar Studio 15,India,Trade Show,qualified,Qualified Lead,Inside Sales,39,Medium,Qualified lead or active sales opportunity.
+L0020,Dev,Costa,dev.costa@orbit-health-61.example.com,919864807553,Orbit Health 61,United Kingdom,Partner,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0057,Nina,Nguyen,nina.nguyen@nova-logistics-2.example.com,,Nova Logistics 2,Germany,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0086,Lucas,Garcia,lucas.garcia@blue-finance-55.example.com,919880310522,Blue Finance 55,United States,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0042,Chloe,Mehta,chloe.mehta@north-mobility-95.example.com,,North Mobility 95,United Kingdom,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0231,Hana,Walker,hana.walker@nova-mobility-79.example.com,5095552435,Nova Mobility 79,India,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0076,Rohan,Fox,rohan.fox@cedar-mobility-15.example.com,,Cedar Mobility 15,India,Partner,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0060,Noah,Nguyen,noah.nguyen@apex-studio-57.example.com,919837568520,Apex Studio 57,India,Paid Search,working,Qualified Lead,Inside Sales,29,Medium,Qualified lead or active sales opportunity.
+L0080,Liam,Smith,liam.smith@cedar-studio-96.example.com,,Cedar Studio 96,India,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0167,Hana,Roy,hana.roy@pioneer-labs-59.example.com,,Pioneer Labs 59,India,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0193,Isha,Roy,isha.roy@pioneer-retail-12.example.com,,Pioneer Retail 12,India,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0011,Liam,Costa,liam.costa@bright-works-24.example.com,5885556363,Bright Works 24,United Kingdom,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0071,Dev,Kapoor,dev.kapoor@bright-foods-22.example.com,,Bright Foods 22,United Kingdom,Referral,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0209,Ethan,Iyer,ethan.iyer@bright-studio-1.example.com,,Bright Studio 1,United Kingdom,Partner,working,Qualified Lead,Inside Sales,10,Low,Qualified lead or active sales opportunity.
+L8503,Bad,Email3,x y@z.com,,Test Co,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0112,Omar,Costa,omar.costa@north-health-98.example.com,,North Health 98,UAE,Referral,working,Qualified Lead,Inside Sales,16,Low,Qualified lead or active sales opportunity.
+L0124,Chloe,Brown,chloe.brown@cedar-studio-19.example.com,4265555140,Cedar Studio 19,UAE,Outbound,qualified,Qualified Lead,Inside Sales,43,High,Qualified lead or active sales opportunity.
+L0140,Chloe,Fox,chloe.fox@summit-mobility-74.example.com,,Summit Mobility 74,United Kingdom,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0125,Noah,Roy,noah.roy@zen-finance-41.example.com,2045556131,Zen Finance 41,United Kingdom,Referral,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0236,Sofia,Brown,sofia.brown@apex-labs-94.example.com,,Apex Labs 94,India,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L8500,Bad,Email0,john.doe@@mail.com,,Test Co,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0012,Maya,Singh,maya.singh@summit-health-84.example.com,919814164775,Summit Health 84,India,Paid Search,qualified,Qualified Lead,Inside Sales,18,Low,Qualified lead or active sales opportunity.
+L0225,Emma,Garcia,emma.garcia@orbit-logistics-57.example.com,,Orbit Logistics 57,India,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0107,Dev,Roy,dev.roy@zen-health-61.example.com,,Zen Health 61,India,Webinar,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0084,Noah,Lee,noah.lee@zen-foods-47.example.com,919833188838,Zen Foods 47,India,Referral,new,New Lead,Inside Sales,4,Low,New lead requiring initial sales follow-up.
+L0117,Olivia,Costa,olivia.costa@zen-works-66.example.com,919887652255,Zen Works 66,UAE,Referral,working,Qualified Lead,Inside Sales,17,Low,Qualified lead or active sales opportunity.
+L0127,Arjun,Khan,arjun.khan@orbit-labs-23.example.com,,Orbit Labs 23,United States,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0176,Omar,Brown,omar.brown@zen-foods-56.example.com,7575554869,Zen Foods 56,UAE,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0220,Emma,Müller,emma.muller@cedar-health-21.example.com,,Cedar Health 21,United States,Paid Search,new,New Lead,Inside Sales,24,Medium,New lead requiring initial sales follow-up.
+L0004,Omar,Costa,omar.costa@summit-systems-21.example.com,2395558711,Summit Systems 21,United States,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0028,Kabir,Singh,kabir.singh@nova-mobility-49.example.com,,Nova Mobility 49,United States,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0154,Rohan,Das,rohan.das@zen-mobility-65.example.com,,Zen Mobility 65,India,Paid Search,qualified,Qualified Lead,Inside Sales,15,Low,Qualified lead or active sales opportunity.
+L8502,Bad,Email2,a@b,,Test Co,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0101,Arjun,Roy,arjun.roy@pioneer-mobility-87.example.com,3235558357,Pioneer Mobility 87,United States,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0024,Priya,Sharma,priya.sharma@blue-finance-8.example.com,5835558056,Blue Finance 8,UAE,Partner,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0046,Chloe,Das,chloe.das@north-mobility-18.example.com,,North Mobility 18,India,Partner,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0145,Noah,Das,noah.das@blue-retail-12.example.com,,Blue Retail 12,United States,Paid Search,qualified,Qualified Lead,Inside Sales,21,Medium,Qualified lead or active sales opportunity.
+L0188,Liam,Brown,liam.brown@cedar-finance-95.example.com,3235559943,Cedar Finance 95,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0238,Emma,Das,emma.das@pioneer-finance-4.example.com,919829539994,Pioneer Finance 4,United Kingdom,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0091,Isha,Das,isha.das@orbit-finance-53.example.com,,Orbit Finance 53,India,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0189,Isha,Singh,isha.singh@pioneer-labs-57.example.com,919888112812,Pioneer Labs 57,UAE,Paid Search,new,New Lead,Inside Sales,7,Low,New lead requiring initial sales follow-up.
+L0204,Chloe,Kapoor,chloe.kapoor@zen-logistics-34.example.com,,Zen Logistics 34,India,Referral,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0219,Sofia,Silva,sofia.silva@summit-works-50.example.com,919862744287,Summit Works 50,United States,Webinar,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L8501,Bad,Email1,no-at-sign.com,,Test Co,India,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0052,Noah,Brown,noah.brown@zen-studio-52.example.com,2465551637,Zen Studio 52,Germany,Paid Search,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0170,Dev,Fox,dev.fox@blue-labs-25.example.com,,Blue Labs 25,India,Paid Search,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0232,Noah,Mehta,noah.mehta@cedar-studio-25.example.com,9885558592,Cedar Studio 25,India,Webinar,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L0095,Aarav,Kapoor,aarav.kapoor@orbit-logistics-43.example.com,3335556582,Orbit Logistics 43,India,Website,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0149,Ethan,Kapoor,ethan.kapoor@orbit-studio-20.example.com,,Orbit Studio 20,India,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0229,Maya,Kapoor,maya.kapoor@north-studio-55.example.com,,North Studio 55,Germany,Website,new,New Lead,Inside Sales,1,Low,New lead requiring initial sales follow-up.
+L0137,Isha,Brown,isha.brown@orbit-retail-31.example.com,4115554755,Orbit Retail 31,United States,Webinar,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0235,Olivia,Rossi,olivia.rossi@bright-studio-78.example.com,919816767531,Bright Studio 78,UAE,Outbound,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0067,Maya,Smith,maya.smith@cedar-foods-49.example.com,2575551154,Cedar Foods 49,United States,Trade Show,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0051,Zara,Brown,zara.brown@zen-finance-7.example.com,,Zen Finance 7,United Kingdom,Webinar,working,Qualified Lead,Inside Sales,30,Medium,Qualified lead or active sales opportunity.
+L0088,Arjun,Patel,arjun.patel@cedar-health-60.example.com,,Cedar Health 60,United States,Trade Show,qualified,Qualified Lead,Inside Sales,33,Medium,Qualified lead or active sales opportunity.
+L0222,Noah,Smith,noah.smith@apex-labs-73.example.com,,Apex Labs 73,United Kingdom,Website,qualified,Qualified Lead,Inside Sales,31,Medium,Qualified lead or active sales opportunity.
+L0190,Nina,Khan,nina.khan@summit-labs-82.example.com,6615557750,Summit Labs 82,India,Trade Show,qualified,Qualified Lead,Inside Sales,33,Medium,Qualified lead or active sales opportunity.
+L0017,Maya,Rossi,maya.rossi@orbit-health-9.example.com,2755551878,Orbit Health 9,United States,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0059,Noah,Walker,noah.walker@bright-works-96.example.com,,Bright Works 96,United States,Outbound,new,New Lead,Inside Sales,4,Low,New lead requiring initial sales follow-up.
+L0002,Priya,Fox,priya.fox@summit-finance-27.example.com,919877834855,Summit Finance 27,United States,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L0122,Olivia,Silva,olivia.silva@blue-health-27.example.com,,Blue Health 27,India,Website,qualified,Qualified Lead,Inside Sales,48,High,Qualified lead or active sales opportunity.
+L0016,Ethan,Müller,ethan.muller@north-studio-98.example.com,,North Studio 98,UAE,Referral,qualified,Qualified Lead,Inside Sales,35,Medium,Qualified lead or active sales opportunity.
+L8000,Anon,Visitor0,,,,,Website,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L8001,Anon,Visitor1,,,,,Website,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L8002,Anon,Visitor2,,,,,Website,new,New Lead,Inside Sales,3,Low,New lead requiring initial sales follow-up.
+L8003,Anon,Visitor3,,,,,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.
+L8004,Anon,Visitor4,,,,,Website,new,New Lead,Inside Sales,0,Low,New lead requiring initial sales follow-up.

@@ -1,0 +1,5 @@
+lead_id,first_name,last_name,email,phone,company,country,source,lead_status,lifecycle_stage,assigned_team,lead_score,priority,routing_reason
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,United States,Paid Search,lost,Nurture Required,Marketing Nurture,0,Low,No higher-priority lifecycle condition matched.
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,919834064874,North Works 87,India,Website,disqualified,Nurture Required,Marketing Nurture,0,Low,No higher-priority lifecycle condition matched.
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,UAE,Webinar,lost,Nurture Required,Marketing Nurture,0,Low,No higher-priority lifecycle condition matched.
+L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,,Zen Systems 44,United Kingdom,Trade Show,disqualified,Nurture Required,Marketing Nurture,0,Low,No higher-priority lifecycle condition matched.

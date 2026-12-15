@@ -1,0 +1,41 @@
+lead_id,first_name,last_name,email,phone,company,country,source,lead_status,lifecycle_stage,assigned_team,lead_score,priority,routing_reason
+L0103,Maya,Nguyen,maya.nguyen@nova-foods-19.example.com,919891692326,Nova Foods 19,United States,Website,converted,Existing Customer,Account Management,15,Low,Existing customer with an order.
+L0200,Noah,Das,noah.das@apex-labs-1.example.com,,Apex Labs 1,India,Outbound,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0073,Nina,Roy,nina.roy@summit-finance-49.example.com,5735552865,Summit Finance 49,India,Partner,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0218,Sofia,Kapoor,sofia.kapoor@zen-studio-33.example.com,,Zen Studio 33,United Kingdom,Outbound,converted,Existing Customer,Account Management,1,Low,Existing customer with an order.
+L0064,Dev,Silva,dev.silva@summit-works-27.example.com,2155554470,Summit Works 27,United Kingdom,Webinar,converted,Existing Customer,Account Management,4,Low,Existing customer with an order.
+L0148,Maya,Singh,maya.singh@bright-studio-14.example.com,,Bright Studio 14,United States,Website,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0182,Zara,Walker,zara.walker@bright-studio-5.example.com,,Bright Studio 5,United Kingdom,Webinar,converted,Existing Customer,Account Management,15,Low,Existing customer with an order.
+L0022,Arjun,Khan,arjun.khan@north-systems-99.example.com,919855617282,North Systems 99,UAE,Trade Show,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0181,Nina,Roy,nina.roy@apex-foods-46.example.com,,Apex Foods 46,United States,Website,converted,Existing Customer,Account Management,1,Low,Existing customer with an order.
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,,Zen Health 58,India,Paid Search,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0119,Omar,Silva,omar.silva@blue-logistics-96.example.com,8355558259,Blue Logistics 96,United States,Outbound,converted,Existing Customer,Account Management,3,Low,Existing customer with an order.
+L0039,Priya,Das,priya.das@summit-studio-31.example.com,,Summit Studio 31,United Kingdom,Trade Show,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0240,Isha,Sharma,isha.sharma@blue-studio-76.example.com,919842392076,Blue Studio 76,United States,Partner,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0168,Lucas,Müller,lucas.muller@pioneer-foods-68.example.com,919838058347,Pioneer Foods 68,Germany,Website,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0029,Priya,Costa,priya.costa@north-labs-6.example.com,919850851122,North Labs 6,India,Paid Search,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0006,Noah,Brown,noah.brown@cedar-foods-87.example.com,,Cedar Foods 87,United States,Referral,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0019,Lucas,Khan,lucas.khan@north-logistics-22.example.com,,North Logistics 22,United States,Partner,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0116,Kabir,Müller,kabir.muller@pioneer-mobility-77.example.com,919898203489,Pioneer Mobility 77,United States,Website,converted,Existing Customer,Account Management,3,Low,Existing customer with an order.
+L0056,Olivia,Rossi,olivia.rossi@bright-health-79.example.com,4485551831,Bright Health 79,India,Paid Search,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0129,Arjun,Rossi,arjun.rossi@cedar-retail-67.example.com,,Cedar Retail 67,Germany,Webinar,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0203,Noah,Brown,noah.brown@bright-foods-38.example.com,,Bright Foods 38,United Kingdom,Webinar,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0165,Arjun,Fox,arjun.fox@bright-foods-71.example.com,,Bright Foods 71,India,Webinar,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0111,Hana,Brown,hana.brown@nova-studio-26.example.com,919864996550,Nova Studio 26,United Kingdom,Referral,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0100,Lucas,Smith,lucas.smith@pioneer-foods-24.example.com,,Pioneer Foods 24,United Kingdom,Referral,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0030,Kabir,Smith,kabir.smith@summit-mobility-3.example.com,4495553063,Summit Mobility 3,United States,Trade Show,converted,Existing Customer,Account Management,6,Low,Existing customer with an order.
+L0075,Kabir,Das,kabir.das@apex-health-39.example.com,919825446483,Apex Health 39,United States,Trade Show,converted,Existing Customer,Account Management,3,Low,Existing customer with an order.
+L0041,Zara,Costa,zara.costa@zen-works-9.example.com,919877085942,Zen Works 9,United States,Partner,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0032,Omar,Costa,omar.costa@apex-systems-48.example.com,919873655158,Apex Systems 48,United States,Outbound,converted,Existing Customer,Account Management,4,Low,Existing customer with an order.
+L0224,Lucas,Nguyen,lucas.nguyen@pioneer-works-44.example.com,,Pioneer Works 44,United States,Website,converted,Existing Customer,Account Management,10,Low,Existing customer with an order.
+L0055,Olivia,Iyer,olivia.iyer@summit-systems-99.example.com,,Summit Systems 99,United States,Referral,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0144,Aarav,Silva,aarav.silva@apex-retail-53.example.com,6045555094,Apex Retail 53,United Kingdom,Outbound,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0130,Zara,Patel,zara.patel@bright-mobility-76.example.com,919828082355,Bright Mobility 76,India,Webinar,converted,Existing Customer,Account Management,1,Low,Existing customer with an order.
+L0058,Omar,Iyer,omar.iyer@zen-retail-23.example.com,,Zen Retail 23,India,Webinar,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0196,Maya,Kapoor,maya.kapoor@apex-logistics-15.example.com,,Apex Logistics 15,Germany,Partner,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0187,Dev,Mehta,dev.mehta@orbit-foods-9.example.com,,Orbit Foods 9,India,Referral,converted,Existing Customer,Account Management,13,Low,Existing customer with an order.
+L0212,Lucas,Silva,lucas.silva@apex-studio-70.example.com,,Apex Studio 70,United Kingdom,Paid Search,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0234,Rohan,Costa,rohan.costa@apex-works-21.example.com,,Apex Works 21,India,Trade Show,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0152,Rohan,Silva,rohan.silva@nova-finance-58.example.com,,Nova Finance 58,India,Referral,converted,Existing Customer,Account Management,10,Low,Existing customer with an order.
+L0102,Emma,Brown,emma.brown@bright-mobility-34.example.com,,Bright Mobility 34,Germany,Paid Search,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
+L0021,Aarav,Silva,aarav.silva@orbit-foods-7.example.com,,Orbit Foods 7,United States,Trade Show,converted,Existing Customer,Account Management,0,Low,Existing customer with an order.
