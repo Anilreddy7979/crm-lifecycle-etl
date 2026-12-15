@@ -158,3 +158,239 @@ def remap_related_records(data, duplicate_mapping):
     return updated_data
 
 
+
+def remove_duplicate_activities(activities):
+    """
+    Remove exact duplicate activity records.
+    """
+
+    activities = activities.copy()
+
+    original_count = len(activities)
+
+    activities = activities.drop_duplicates(
+        keep="first"
+    ).copy()
+
+    removed_count = original_count - len(activities)
+
+    print("Duplicate activities removed:", removed_count)
+
+    return activities
+
+
+
+def validate_foreign_keys(leads, related_data):
+    """
+    Check whether all related records reference valid lead IDs.
+    """
+
+    valid_lead_ids = set(leads["lead_id"])
+
+    results = {}
+
+    for table_name in [
+        "activities",
+        "opportunities",
+        "orders",
+        "tickets",
+    ]:
+        df = related_data[table_name]
+
+        invalid_rows = df[
+            ~df["lead_id"].isin(valid_lead_ids)
+        ]
+
+        results[table_name] = len(invalid_rows)
+
+    return results
+
+
+
+def quarantine_invalid_foreign_keys(leads, related_data):
+    """
+    Separate records with invalid lead IDs and preserve
+    their original data with a rejection reason.
+    """
+
+    valid_lead_ids = set(leads["lead_id"])
+
+    clean_data = {}
+    quarantine = {}
+
+    for table_name, df in related_data.items():
+
+        invalid_mask = ~df["lead_id"].isin(valid_lead_ids)
+
+        invalid_rows = df[invalid_mask].copy()
+        valid_rows = df[~invalid_mask].copy()
+
+        if not invalid_rows.empty:
+            invalid_rows["rejection_reason"] = (
+                "Referenced lead_id does not exist"
+            )
+
+        clean_data[table_name] = valid_rows
+        quarantine[table_name] = invalid_rows
+
+    return clean_data, quarantine
+
+
+
+
+def clean_related_data(data):
+    """
+    Clean dates, amounts and text fields in related datasets.
+    """
+
+    data = {
+        table_name: df.copy()
+        for table_name, df in data.items()
+    }
+
+    # Standardize date columns
+    date_columns = {
+        "activities": ["activity_date"],
+        "opportunities": ["close_date"],
+        "orders": ["order_date", "contract_end_date"],
+        "tickets": ["opened_date"],
+    }
+
+    for table_name, columns in date_columns.items():
+
+        for column in columns:
+            data[table_name][column] = pd.to_datetime(
+                data[table_name][column],
+                format="mixed",
+                dayfirst=True,
+                errors="coerce"
+            )
+
+    # Standardize monetary amounts
+    for table_name in ["opportunities", "orders"]:
+
+        data[table_name]["amount"] = pd.to_numeric(
+            data[table_name]["amount"]
+            .astype("string")
+            .str.replace(r"[$,]", "", regex=True)
+            .str.strip(),
+            errors="coerce"
+        )
+
+    # Normalize text fields
+    text_columns = {
+        "opportunities": ["stage"],
+        "tickets": ["status", "severity"],
+    }
+
+    for table_name, columns in text_columns.items():
+
+        for column in columns:
+            data[table_name][column] = (
+                data[table_name][column]
+                .astype("string")
+                .str.strip()
+                .str.lower()
+            )
+
+    return data
+
+
+
+
+def normalize_country_and_phone(leads):
+    """
+    Standardize country names and clean phone numbers.
+    """
+
+    leads = leads.copy()
+
+    # Normalize country names
+    country_mapping = {
+        "india": "India",
+        "in": "India",
+        "usa": "United States",
+        "us": "United States",
+        "united states": "United States",
+        "uk": "United Kingdom",
+        "united kingdom": "United Kingdom",
+        "germany": "Germany",
+        "uae": "UAE",
+    }
+
+    leads["country"] = (
+        leads["country"]
+        .str.lower()
+        .map(country_mapping)
+    )
+
+    # Clean phone numbers
+    leads["phone"] = (
+        leads["phone"]
+        .str.replace(r"\D", "", regex=True)
+    )
+
+    # Remove numbers that are too short
+    leads.loc[
+        leads["phone"].str.len() < 10,
+        "phone"
+    ] = pd.NA
+
+    return leads
+
+
+
+
+def transform_data(raw_data):
+    """
+    Run the complete cleaning and transformation process.
+    """
+
+    # Step 1: Normalize and clean leads
+    leads = normalize_leads(raw_data["leads"])
+    leads = clean_lead_fields(leads)
+    leads = normalize_country_and_phone(leads)
+
+    # Step 2: Remove duplicate leads
+    leads, duplicate_mapping = deduplicate_leads(leads)
+
+    # Step 3: Remap related records
+    updated_data = remap_related_records(
+        raw_data,
+        duplicate_mapping
+    )
+
+    # Step 4: Separate related datasets
+    related_data = {
+        name: df
+        for name, df in updated_data.items()
+        if name != "leads"
+    }
+
+    # Step 5: Quarantine invalid foreign keys
+    clean_data, quarantine = quarantine_invalid_foreign_keys(
+        leads,
+        related_data
+    )
+
+    # Step 6: Remove exact duplicate activities
+    clean_data["activities"] = remove_duplicate_activities(
+        clean_data["activities"]
+    )
+
+    # Step 7: Clean dates, amounts and statuses
+    clean_data = clean_related_data(clean_data)
+
+    # Step 8: Return transformed datasets and audit information
+    return {
+        "leads": leads,
+        **clean_data,
+    }, {
+        "duplicate_lead_mapping": duplicate_mapping,
+        "quarantine": quarantine,
+    }
+
+
+
+
+
